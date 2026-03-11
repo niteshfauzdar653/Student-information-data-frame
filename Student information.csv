@@ -1,0 +1,11 @@
+,student_id,Student_name,Course,Course_Duration(in month),Total_fees
+0,1,Nitesh,Data science,8,200000
+1,2,sudhir,AI ML,9,30000
+2,3,Raj,Data Analytics,6,40000
+3,4,Dinesh,web development,7,50000
+4,5,Rishpal,Digital marketing,4,44000
+5,6,Samarth,Backend Developer,5,23000
+6,7,pulkit,Data science,12,45000
+7,8,Saanvi,Data Analytics,11,67000
+8,9,Garvit,AI ML,10,18000
+9,10,Vani,Data Engineer,11,19000
